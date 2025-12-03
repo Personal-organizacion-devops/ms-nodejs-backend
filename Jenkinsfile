@@ -41,10 +41,10 @@ pipeline {
         stage('Azure Login') {
             steps {
                 withCredentials([
-                    string(credentialsId: 'azure-clientId',       variable: 'CLIENT_ID'),
-                    string(credentialsId: 'azure-clientSecret',   variable: 'CLIENT_SECRET'),
-                    string(credentialsId: 'azure-tenantId',       variable: 'TENANT_ID'),
-                    string(credentialsId: 'azure-subscriptionId', variable: 'SUBSCRIPTION_ID')
+                    string(credentialsId: 'clientId',       variable: 'CLIENT_ID'),
+                    string(credentialsId: 'clientSecret',   variable: 'CLIENT_SECRET'),
+                    string(credentialsId: 'tenantId',       variable: 'TENANT_ID'),
+                    string(credentialsId: 'subscriptionId', variable: 'SUBSCRIPTION_ID')
                 ]) {
                     sh '''
                       echo ">>> Azure login..."
